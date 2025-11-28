@@ -32,12 +32,12 @@ git commit -m "Initial commit: AI Fashion Stylist"
 ### Push para o GitHub
 
 ```bash
-git remote add origin https://github.com/SEU_USUARIO/ai-fashion-stylist.git
+git remote add origin https://github.com/aentrosada/ia-fashion.git
 git branch -M main
 git push -u origin main
 ```
 
-> 💡 **Substitua** `SEU_USUARIO` pelo seu nome de usuário do GitHub
+> 💡 **Repositório configurado**: https://github.com/aentrosada/ia-fashion
 
 ---
 

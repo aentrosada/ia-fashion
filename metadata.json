@@ -1,0 +1,5 @@
+{
+  "name": "AI Fashion Stylist",
+  "description": "An AI-powered personal stylist that generates complete, shoppable outfit suggestions based on user's inspiration images, preferred stores, and body measurements.",
+  "requestFramePermissions": []
+}
